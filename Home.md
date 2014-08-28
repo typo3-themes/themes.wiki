@@ -4,3 +4,5 @@ Discussion:
 * have releasecandidate and development branch
 * pull request -> develpoment -> releasecandidate -> master
 * feature branches
+
+* combine themes_manager and themes_builder in one extension
