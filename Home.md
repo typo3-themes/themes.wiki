@@ -10,3 +10,7 @@
 ## extension merging
 
 * combine themes_manager and themes_builder in one extension
+
+## try to add a roadmap
+* ...
+* ...
