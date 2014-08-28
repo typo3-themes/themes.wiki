@@ -16,4 +16,5 @@
 * ...
 
 ## code meetings once a week
-* ...
+* issues as list before
+* if discussions are longer seperate in small discussions with just 5 minutes.
