@@ -7,6 +7,8 @@
 * pull request -> develpoment -> releasecandidate -> master
 * feature branches
 
+* travis include into all extensions
+
 ## extension merging
 
 * combine themes_manager and themes_builder in one extension
