@@ -6,7 +6,7 @@ Please look into the TypoScript Dokumentation and add your Menu via TS.
 Additionally you can add constants to configure your theme easily.
 After Clearing the Cache your Theme should be able to find your constants and allow you to configure your Theme.
 
-# Footer
+# Content
 
 ## I need more columns in the footer
 
