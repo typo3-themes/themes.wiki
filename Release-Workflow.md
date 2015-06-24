@@ -1,6 +1,6 @@
-The release is done fully automated via github webhooks, that means, that every tag gets released.
+The release is done fully automated via github webhooks, that means, that every tag gets released to the  [TYPO3 Extension repository](http://typo3.org/extensions/repository/?id=23&L=0&q=theme).
 
-To achieve that we have use the username ```themes``` which is controlled by _gizzle_ a gitwebhook library by @namelesscoder.
+To achieve that we have use the username ```themes``` which is controlled by _gizzle_ a gitwebhook library by [@namelesscoder](https://github.com/NamelessCoder/typo3-repository-gizzle).
 
 Versioning
 ----------
