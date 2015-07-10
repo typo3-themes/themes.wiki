@@ -2,7 +2,9 @@ This page is thought to link to all themes, which are bought via the team and so
 
 | theme        | license holder    | source   |
 |--------------|-------------------|----------|
-| mosaic       | cybercraft        | https://wrapbootstrap.com/theme/mosaic-responsive-professional-theme-WB0160788 | highland     | cybercraft        | https://wrapbootstrap.com/theme/highland-multipage-business-template-WB05K85MJ | restart      | cybercraft        | https://wrapbootstrap.com/theme/restart-clean-minimal-business-WB0NPLR53
+| mosaic       | cybercraft        | https://wrapbootstrap.com/theme/mosaic-responsive-professional-theme-WB0160788 |
+| highland     | cybercraft        | https://wrapbootstrap.com/theme/highland-multipage-business-template-WB05K85MJ |
+| restart      | cybercraft        | https://wrapbootstrap.com/theme/restart-clean-minimal-business-WB0NPLR53 |
 | travel       |                   |          |
 | epona        |                   |          |
 | paperclip    | coding.ms         | https://wrapbootstrap.com/theme/paperclip-responsive-business-template-WB0405737 |
