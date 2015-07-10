@@ -5,7 +5,6 @@ This page is thought to link to all themes, which are bought via the team and so
 | mosaic       | cybercraft GmbH   | https://wrapbootstrap.com/theme/mosaic-responsive-professional-theme-WB0160788 |
 | highland     | cybercraft GmbH   | https://wrapbootstrap.com/theme/highland-multipage-business-template-WB05K85MJ |
 | travel       |                   |          |
-
 | epona        |                   |          |
 | paperclip    | coding.ms         | https://wrapbootstrap.com/theme/paperclip-responsive-business-template-WB0405737 |
 | mist         | coding.ms         | https://wrapbootstrap.com/theme/mist-multipage-business-template-WB0F5H672 |
