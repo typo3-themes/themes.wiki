@@ -8,3 +8,4 @@ This page is thought to link to all themes, which are bought via the team and so
 | unify        | jweiland          | https://wrapbootstrap.com/theme/unify-responsive-website-template-WB0412697 |
 | paperclip    | coding.ms         | https://wrapbootstrap.com/theme/paperclip-responsive-business-template-WB0405737 |
 | mist         | coding.ms         | https://wrapbootstrap.com/theme/mist-multipage-business-template-WB0F5H672 |
+| ultima         | Kay Strobach    | https://wrapbootstrap.com/theme/ultima-awesome-flat-landing-page-WB0D5H538 |
