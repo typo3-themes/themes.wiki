@@ -10,3 +10,4 @@ This page is thought to link to all themes, which are bought via the team and so
 | restart      | cybercraft     | https://wrapbootstrap.com/theme/restart-clean-minimal-business-WB0NPLR53 |
 | ultima       | Kay Strobach   | https://wrapbootstrap.com/theme/ultima-awesome-flat-landing-page-WB0D5H538 |
 | unify        | jweiland       | https://wrapbootstrap.com/theme/unify-responsive-website-template-WB0412697 |
+| numo        | jweiland       | https://wrapbootstrap.com/theme/numo-flat-portfolio-for-creatives-WB01T3BNR |
