@@ -1,13 +1,41 @@
 This page is thought to link to all themes, which are bought via the team and so potentially open source licensable (they are just, if they are released here in the organization).
 
-| theme        | license holder | source   |
-|--------------|----------------|----------|
-| AppStrap     | Kay Strobach   | https://wrapbootstrap.com/theme/appstrap-responsive-website-template-WB0C6D0H4 |
-| highland     | cybercraft     | https://wrapbootstrap.com/theme/highland-multipage-business-template-WB05K85MJ |
-| mist         | coding.ms      | https://wrapbootstrap.com/theme/mist-multipage-business-template-WB0F5H672 |
-| mosaic       | cybercraft     | https://wrapbootstrap.com/theme/mosaic-responsive-professional-theme-WB0160788 |
-| paperclip    | coding.ms      | https://wrapbootstrap.com/theme/paperclip-responsive-business-template-WB0405737 |
-| restart      | cybercraft     | https://wrapbootstrap.com/theme/restart-clean-minimal-business-WB0NPLR53 |
-| ultima       | Kay Strobach   | https://wrapbootstrap.com/theme/ultima-awesome-flat-landing-page-WB0D5H538 |
-| unify        | jweiland       | https://wrapbootstrap.com/theme/unify-responsive-website-template-WB0412697 |
-| numo        | Kay Strobach    | https://wrapbootstrap.com/theme/numo-flat-portfolio-for-creatives-WB01T3BNR |
+If the theme is taken from wrapbootstrap.com the license is a extended license. You can take a look into the license here http://support.wrapbootstrap.com/knowledge_base/topics/usage-licenses .
+
+## Sponsored by coding.ms
+
+| theme        | source   |
+|--------------|----------|
+| mist         | https://wrapbootstrap.com/theme/mist-multipage-business-template-WB0F5H672 |
+| paperclip    | https://wrapbootstrap.com/theme/paperclip-responsive-business-template-WB0405737 |
+
+
+
+## Sponsored by cybercr@ft ® - media manufactory UG (haftungsbeschränkt
+
+| theme        | source   |
+|--------------|----------|
+| highland     | https://wrapbootstrap.com/theme/highland-multipage-business-template-WB05K85MJ |
+| mosaic       | https://wrapbootstrap.com/theme/mosaic-responsive-professional-theme-WB0160788 |
+| restart      | https://wrapbootstrap.com/theme/restart-clean-minimal-business-WB0NPLR53 |
+
+
+
+## Sponsored by Kay Strobach
+
+
+| theme        | source   |
+|--------------|----------|
+| AppStrap     | https://wrapbootstrap.com/theme/appstrap-responsive-website-template-WB0C6D0H4 |
+| ultima       | https://wrapbootstrap.com/theme/ultima-awesome-flat-landing-page-WB0D5H538 |
+| numo         | https://wrapbootstrap.com/theme/numo-flat-portfolio-for-creatives-WB01T3BNR |
+
+
+
+
+
+## Sponsored by jweiland.net
+
+| theme        | source   |
+|--------------|----------|
+| unify        | https://wrapbootstrap.com/theme/unify-responsive-website-template-WB0412697 |
