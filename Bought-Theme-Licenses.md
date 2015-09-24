@@ -29,7 +29,7 @@ If the theme is taken from wrapbootstrap.com the license is a extended license. 
 | AppStrap     | https://wrapbootstrap.com/theme/appstrap-responsive-website-template-WB0C6D0H4 |
 | ultima       | https://wrapbootstrap.com/theme/ultima-awesome-flat-landing-page-WB0D5H538 |
 | numo         | https://wrapbootstrap.com/theme/numo-flat-portfolio-for-creatives-WB01T3BNR |
-
+| sunshine     | https://wrapbootstrap.com/theme/sunshine-one-page-responsive-theme-WB0244D3D |
 
 
 
